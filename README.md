@@ -45,6 +45,11 @@ release's `limeloader-<version>-quest.zip` as the custom `melon_data.zip`. Then 
 
 ## Changelog
 
+### 0.1.1
+
+- Built for the current game build (ea0.1.10.2, versionCode 386). 0.1.0 was built for the earlier
+  versionCode 326 build, so Ember Installer refused to install it on updated headsets.
+
 ### 0.1.0
 
 First release.
